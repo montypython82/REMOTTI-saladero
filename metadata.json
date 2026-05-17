@@ -1,0 +1,6 @@
+{
+  "name": "Visualizador 3D Saladero - Propuesta Modificación",
+  "description": "Modelo 3D interactivo para visualizar la elevación del puente grúa y paredes. Preparado para funcionamiento offline (PWA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API", "REMAKING_ASSETS"]
+}
